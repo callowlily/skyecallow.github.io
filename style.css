@@ -207,3 +207,25 @@ footer {
         height: 60vh;
     }
 }
+
+/* ---------- Archive Link ---------- */
+
+.archive-link {
+    display: block;
+    width: fit-content;
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 25px;
+    text-decoration: underline;
+    text-decoration-thickness: 0.5px;
+    text-underline-offset: 4px;
+}
+
+.archive-link:visited {
+    color: #666;
+}
+
+.archive-link:hover {
+    color: black;
+    opacity: 1;
+}
