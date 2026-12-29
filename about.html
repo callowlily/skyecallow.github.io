@@ -1,11 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | Skye Callow</title>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="favicon.png">
+
+<style>
+/* About page only */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.about-portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+.about-layout .bio {
+    margin: 0;
+    width: auto;
+}
+
+.about-layout .bio p:first-child {
+    margin-top: 0;
+}
+
+@media (max-width: 800px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-portrait {
+        max-width: 340px;
+    }
+}
+</style>
+
 </head>
 
 <body>
@@ -24,27 +63,36 @@
 </nav>
 
 </header>
-  
+
 <section>
 
 <h1>About</h1>
+
+<div class="about-layout">
+
+<img class="about-portrait"
+src="portait_02.webp"
+alt="Skye Callow standing alongside her artwork in a gallery">
 
 <div class="bio">
 
 <p>
 Skye Callow is an artist based in Winnipeg, Manitoba. She is an image maker.
 
-Skye makes work because she is suspicious of photography, particularly in relation to the aestheticization of landscape and how image-making and consumption shapes our personal connections to place. Skye contends with this curiosity through the disruption, deconstruction, transformation, and translation of images through processes such as image transfer, assemblage, and fragmentation. She considers images as objects, recordings, constructions, echoes, hallucinations, ghosts — among other things. 
-
+Skye makes work because she is suspicious of photography, particularly in relation to the aestheticization of landscape and how image-making and consumption shapes our personal connections to place. Skye contends with this curiosity through the disruption, deconstruction, transformation, and translation of images through processes such as image transfer, assemblage, and fragmentation. She considers images as objects, recordings, constructions, echoes, hallucinations, ghosts — among other things.
+</p>
 
 <p>
 Skye is currently an MFA candidate at the University of Manitoba’s School of Art. She is originally from Sandy Hook, Manitoba, along the shores of Lake Winnipeg. Skye is the Distribution and Collections Coordinator at the Winnipeg Film Group and a member of the Open City Cinema Collective (The Winnipeg Underground Film Festival).
+</p>
 
 <p>
 Inquiries:
 <br>
 <a href="mailto:callowskye1@gmail.com">callowskye1@gmail.com</a>
 </p>
+
+</div>
 
 </div>
 
