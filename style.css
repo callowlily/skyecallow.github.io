@@ -194,3 +194,11 @@ footer {
 }
 ```
 
+/* Keep homepage image unchanged on hover */
+.hero a:hover,
+.hero a:hover img {
+    opacity: 1;
+    filter: none;
+    cursor: pointer;
+}
+
