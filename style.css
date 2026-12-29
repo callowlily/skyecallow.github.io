@@ -1,4 +1,4 @@
-```css
+
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +10,7 @@ body {
     color: black;
     font-family: "Times New Roman", Times, serif;
     line-height: 1.5;
+    text-align: left;
 }
 
 a {
@@ -47,7 +48,7 @@ nav {
 
 section {
     max-width: 1200px;
-    margin: auto;
+    margin: 0;
     padding: 60px;
 }
 
@@ -58,6 +59,19 @@ section {
     height: 80vh;
     object-fit: cover;
     display: block;
+}
+
+.hero a {
+    display: block;
+}
+
+/* Keep homepage image unchanged on hover */
+
+.hero a:hover,
+.hero a:hover img {
+    opacity: 1;
+    filter: none;
+    cursor: pointer;
 }
 
 .photo-credit {
@@ -88,6 +102,7 @@ section {
     font-size: 0.95rem;
     color: #666;
 }
+
 /* ---------- Project Pages ---------- */
 
 .project-note {
@@ -140,7 +155,7 @@ section {
 
 .bio {
     max-width: 700px;
-    margin: 0 auto;
+    margin: 0;
 }
 
 .bio p {
@@ -192,13 +207,3 @@ footer {
         height: 60vh;
     }
 }
-```
-
-/* Keep homepage image unchanged on hover */
-.hero a:hover,
-.hero a:hover img {
-    opacity: 1;
-    filter: none;
-    cursor: pointer;
-}
-
